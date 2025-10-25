@@ -3,7 +3,6 @@ import { useLanguage } from '../store/language';
 import { useAuth } from '../store/Auth';
 import {useNavigate} from "react-router";
 
-// Mock axios for demonstration. Replace with your actual API calls.
 const axios = {
   post: (url, data) => {
     return new Promise(resolve => {
@@ -28,7 +27,6 @@ import {
 
 import { Doughnut, Line, Bar } from 'react-chartjs-2';
 
-// Register Chart.js components once
 ChartJS.register(
   ArcElement,
   Tooltip,
@@ -40,7 +38,6 @@ ChartJS.register(
   BarElement
 );
 
-// --- Icon Components (for better visual understanding) ---
 const TractorIcon = () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mr-2 h-6 w-6"><path d="M3 4h18"/><path d="M11 4v10h10"/><path d="m3 14 4 6"/><path d="M18 20 14 14"/><circle cx="18" cy="18" r="2"/><circle cx="7" cy="18" r="4"/></svg>;
 const SunIcon = () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mr-2 h-5 w-5"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>;
 const WaterDropIcon = () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6 text-blue-500"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C5 11.1 4 13 4 15a7 7 0 0 0 7 7z"/></svg>;
@@ -48,7 +45,6 @@ const FertilizerIcon = () => <svg xmlns="http://www.w3.org/2000/svg" width="24" 
 const BugIcon = () => <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6 text-red-500"><path d="M20 10c0-4.4-3.6-8-8-8s-8 3.6-8 8v10h16V10z"/><path d="m12 10-2-4h4l-2 4Z"/><path d="M12 10v10"/><path d="M6 14h-2"/><path d="M18 14h2"/><path d="M6 18H4"/><path d="M18 18h2"/></svg>;
 
 
-// --- Main Dashboard Component ---
 const FarmerDashboard = () => {
   const { isLoggedIn } = useAuth();
   const {T, language, setLanguage} = useLanguage();
@@ -85,7 +81,6 @@ const FarmerDashboard = () => {
     }));
   };
 
-  // Function to run when the "Get Estimate" button is clicked
   const handleGetEstimate = async (e) => {
     e.preventDefault(); // Prevents the page from reloading
     setIsLoading(true);
@@ -173,7 +168,6 @@ const FarmerDashboard = () => {
     <div className="min-h-screen bg-green-50 p-4 sm:p-6 font-sans">
       <div className="max-w-7xl mx-auto">
         
-        {/* --- Header --- */}
         <header className="mb-8">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center">

@@ -11,9 +11,9 @@ const Hero = () => {
       <div className="hero-overlay"></div>
       <div className="container hero-content">
         <motion.div
-          initial={{ opacity: 0, y: 100 }}  // starting state
-          animate={{ opacity: 1, y: 0 }}    // final state
-          transition={{ duration: 1 }}    // animation speed
+          initial={{ opacity: 0, y: 100 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1 }}
         >
           <h1>Smarter Farming, Healthier Harvests.</h1>
           <p className="hero-subtitle">

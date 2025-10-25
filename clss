@@ -1,0 +1,69 @@
+[33mcommit 19945e48b1fec693fcfe7436ef9c451a9b584e5f[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Jay Dholu <jaydholu074@gmail.com>
+Date:   Sat Oct 4 15:59:17 2025 +0530
+
+    Delete api/model_utils/log_tnfr.joblib
+    
+    it is useless now, so deleted it.
+
+[33mcommit e7a17eb516f9b79f25fca81dafc7c8ca2983eb34[m
+Author: Hardattsinh Zala <zalahardatt@gmail.com>
+Date:   Sat Oct 4 11:42:16 2025 +0530
+
+    model routes updated
+
+[33mcommit b86f721c7c04beb5e30f4f9df13e1924bea91175[m
+Merge: 1aaed20 e0629b9
+Author: Hardattsinh Zala <zalahardatt@gmail.com>
+Date:   Sat Oct 4 11:36:52 2025 +0530
+
+    Merge branch 'main' of https://github.com/code-cosmos-tech/AgroCare-AI
+    added home route
+
+[33mcommit 1aaed2048a99e9d6279618fcfbd918a792b6d105[m
+Author: Hardattsinh Zala <zalahardatt@gmail.com>
+Date:   Sat Oct 4 11:34:33 2025 +0530
+
+    updated ml route
+
+[33mcommit 6d3ccc4c09f8f3cd22ee5412fd99685ca60901e3[m
+Author: Hardattsinh Zala <zalahardatt@gmail.com>
+Date:   Sat Oct 4 11:31:38 2025 +0530
+
+    added home
+
+[33mcommit e0629b9fdc2b6bf3d124fab15bc50eb765a65163[m
+Author: Hardattsinh Zala <zalahardatt@gmail.com>
+Date:   Tue Sep 30 10:03:23 2025 +0530
+
+    Create vercel.json
+
+[33mcommit a1c6820c598f8d069dfa348cd4c2972669535bd8[m
+Author: Hardattsinh Zala <zalahardatt@gmail.com>
+Date:   Tue Sep 30 09:57:36 2025 +0530
+
+    Update Dashboard.jsx
+
+[33mcommit 766f72b5f4288f4cfaa342e04d2b09d8ab2b287b[m
+Author: Hardattsinh Zala <zalahardatt@gmail.com>
+Date:   Tue Sep 30 01:27:06 2025 +0530
+
+    Update server.js
+
+[33mcommit 3aea68ca8786553779900b73d359c8db9f7f6386[m
+Author: Hardattsinh Zala <zalahardatt@gmail.com>
+Date:   Tue Sep 30 01:24:08 2025 +0530
+
+    Update Auth.jsx
+
+[33mcommit f7eb31905fa6d8b1e49b90d7c161d8264faf6a05[m
+Author: Hardattsinh Zala <zalahardatt@gmail.com>
+Date:   Tue Sep 30 01:14:02 2025 +0530
+
+    Update server.js
+
+[33mcommit 14cb988d0d11787496425c34e5ae528a88172db1[m
+Author: Hardattsinh Zala <zalahardatt@gmail.com>
+Date:   Tue Sep 30 00:58:27 2025 +0530
+
+    first commit

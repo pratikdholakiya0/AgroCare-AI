@@ -14,6 +14,7 @@ export const AuthProvider = ({ children }) => {
 
     const tokenBearer = "Bearer " + token;
     const URL = "https://agrocare-ai-server.onrender.com";
+    // const URL = "http://localhost:4000";
     const isLoggedIn = !!token;
 
     const AuthenticateUser = async () => {
